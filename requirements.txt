@@ -1,0 +1,7 @@
+anomalib
+opencv-python-headless
+scikit-learn
+pandas
+matplotlib
+torch
+torchvision
